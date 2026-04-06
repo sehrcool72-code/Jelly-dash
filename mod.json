@@ -1,0 +1,29 @@
+{
+    "geode": "5.1.0",
+    "gd": {
+        "win": "*"
+    },
+    "id": "sehrnice.wobble-meme",
+    "name": "Invincible Wobble Meme",
+    "version": "v1.0.0",
+    "developer": "sehrnice",
+    "description": "Everything wobbles when the player touches it! Objects rock back and forth, the player sways with them. Inspired by the invincible meme.",
+    "tags": ["gameplay", "meme", "fun"],
+    "links": {
+        "source": "https://github.com/sehrnice/wobble-meme"
+    },
+    "settings": {
+        "enabled": {
+            "name": "Enable Mod",
+            "description": "Toggle the entire wobble mod on or off.",
+            "type": "bool",
+            "default": true
+        },
+        "physics-mode": {
+            "name": "Physics Chaos Mode",
+            "description": "Objects fall off and tumble away after being touched. WARNING: This makes levels impossible to complete — for sandbox/fun use only.",
+            "type": "bool",
+            "default": false
+        }
+    }
+}
